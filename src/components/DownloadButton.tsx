@@ -16,14 +16,13 @@ export const DownloadButton: React.FC<DownloadButtonProps> = ({
   showSize = true,
 }) => {
   const [downloading, setDownloading] = useState(false);
-
-  const downloadPath = game.localApkPath || `/downloads/${game.slug}.apk`;
   const isLarge = size === 'large';
+  const downloadPath = game.localApkPath || `/downloads/${game.slug}.apk`;
 
-  const handleDownload = () => {
+  const handleDownload = (e: React.MouseEvent) => {
+    e.stopPropagation();
     setDownloading(true);
 
-    // Create a temporary link element to ensure the download starts reliably
     const link = document.createElement('a');
     link.href = downloadPath;
     link.setAttribute('download', `${game.slug}.apk`);
@@ -33,29 +32,26 @@ export const DownloadButton: React.FC<DownloadButtonProps> = ({
 
     setTimeout(() => {
       setDownloading(false);
-    }, 2500);
+    }, 2000);
   };
 
   return (
     <button
       type="button"
       onClick={handleDownload}
-      title={`Download ${game.name} APK`}
-      className={`inline-flex items-center justify-center gap-2 rounded-xl font-bold uppercase tracking-wider text-white bg-[#00C853] hover:bg-[#00E676] shadow-md hover:shadow-emerald-500/30 transition-all duration-200 active:scale-95 cursor-pointer ${
-        isLarge ? 'w-full py-3.5 px-6 text-sm sm:text-base' : 'py-2 px-3 text-xs'
+      className={`inline-flex items-center justify-center gap-2 rounded-xl font-bold uppercase tracking-wider text-white bg-gradient-to-r from-[#D900E8] to-[#8B35F5] hover:opacity-95 shadow-lg shadow-[#D900E8]/20 transition-all duration-200 active:scale-95 cursor-pointer ${
+        isLarge ? 'w-full py-4 px-6 text-base' : 'py-2.5 px-4 text-xs'
       } ${className}`}
     >
       {downloading ? (
         <>
-          <CheckCircle2 className={isLarge ? 'w-5 h-5 text-white animate-bounce' : 'w-4 h-4 text-white animate-bounce'} />
+          <CheckCircle2 className={isLarge ? 'w-5 h-5 animate-bounce' : 'w-4 h-4 animate-bounce'} />
           <span>Starting Download...</span>
         </>
       ) : (
         <>
           <Download className={isLarge ? 'w-5 h-5' : 'w-4 h-4'} />
-          <span>
-            DOWNLOAD APK {showSize && game.appSize ? `(${game.appSize})` : ''}
-          </span>
+          <span>Download APK {showSize && game.appSize ? `(${game.appSize})` : ''}</span>
         </>
       )}
     </button>
