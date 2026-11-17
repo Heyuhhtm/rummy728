@@ -52,7 +52,7 @@ export const Contact: React.FC = () => {
                 <div>
                   <span className="text-gray-400 block">Telegram Channel:</span>
                   <a href={siteConfig.telegramUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-white hover:text-[#FFB800]">
-                    @rummy728_official
+                    Join Telegram Community
                   </a>
                 </div>
               </div>

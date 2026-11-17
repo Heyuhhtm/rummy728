@@ -5,9 +5,9 @@ export const siteConfig = {
   url: 'https://rummy728.com',
   ogImage: '/images/og-banner.png',
   contactEmail: 'support@rummy728.com',
-  telegramUrl: 'https://t.me/rummy728_official', // Configurable placeholder Telegram channel
+  telegramUrl: 'https://t.me/+Nh_3uH9THdpjMjZl', // Official Telegram community
   social: {
-    telegram: 'https://t.me/rummy728_official',
+    telegram: 'https://t.me/+Nh_3uH9THdpjMjZl',
     twitter: 'https://twitter.com/rummy728',
     facebook: 'https://facebook.com/rummy728',
     youtube: 'https://youtube.com/@rummy728',
