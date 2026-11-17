@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bggrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191535" />
+      <stop offset="100%" stop-color="#0B0D14" />
+    </linearGradient>
+    <linearGradient id="icongrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B35F5" />
+      <stop offset="100%" stop-color="#6200EA" />
+    </linearGradient>
+    <linearGradient id="bordergrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B35F5" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#D900E8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#6200EA" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background with rounded corners -->
+  <rect x="16" y="16" width="480" height="480" rx="72" fill="url(#bggrad)" stroke="url(#bordergrad)" stroke-width="8" />
+  
+  <!-- Subtle inner radial glow -->
+  <circle cx="256" cy="240" r="180" fill="#8B35F5" opacity="0.12" filter="url(#glow)" />
+  
+  <!-- Top badge -->
+  <rect x="176" y="48" width="160" height="34" rx="17" fill="#191D29" stroke="#8B35F5" stroke-width="2"/>
+  <text x="256" y="70" font-family="'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="14" fill="#FFB800" text-anchor="middle" letter-spacing="2">RUMMY728</text>
+
+  <!-- Central Icon Graphic -->
+  <g filter="url(#glow)">
+    <path d="M256 190 C220 240 180 260 180 295 C180 325 210 345 242 335 C246 333 248 335 248 340 L240 365 H272 L264 340 C264 335 266 333 270 335 C302 345 332 325 332 295 C332 260 292 240 256 190 Z" fill="url(#icongrad)" stroke="#FFF" stroke-width="4"/>
+  </g>
+
+  <!-- Title Pill -->
+  <rect x="40" y="380" width="432" height="74" rx="20" fill="#12151E" stroke="#8B35F5" stroke-width="3" opacity="0.95"/>
+  <text x="256" y="428" font-family="'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="32" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">
+    DIWA ACE
+  </text>
+</svg>
