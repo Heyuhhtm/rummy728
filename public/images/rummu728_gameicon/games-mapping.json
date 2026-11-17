@@ -180,5 +180,113 @@
     "image": "/images/rummu728_gameicon/diwa-vip.webp",
     "note": "AI-generated illustrative icon; replace with client-authorized official artwork if supplied.",
     "downloadUrl": "https://diwavipshare.in/?channel=2050001&pid=438105762&pkg=com.diwavip.h5&utm_source=chatgpt.com"
+  },
+  {
+    "name": "6E Club",
+    "slug": "6e-club",
+    "image": "/images/new_icons/6e-club.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "DM Play",
+    "slug": "dm-play",
+    "image": "/images/new_icons/dm-play.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Khelv Win",
+    "slug": "khelv-win",
+    "image": "/images/new_icons/khelv-win.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "9K Club",
+    "slug": "9k-club",
+    "image": "/images/new_icons/9k-club.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Maan Win",
+    "slug": "maan-win",
+    "image": "/images/new_icons/maan-win.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "DM First",
+    "slug": "dm-first",
+    "image": "/images/new_icons/dm-first.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Veer Game",
+    "slug": "veer-game",
+    "image": "/images/new_icons/veer-game.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Shree Win",
+    "slug": "shree-win",
+    "image": "/images/new_icons/shree-win.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "123 Rummy",
+    "slug": "123-rummy",
+    "image": "/images/new_icons/123-rummy.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Spin Gold",
+    "slug": "spin-gold",
+    "image": "/images/new_icons/spin-gold.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Cash Rummy",
+    "slug": "cash-rummy",
+    "image": "/images/new_icons/cash-rummy.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Game Rummy",
+    "slug": "game-rummy",
+    "image": "/images/new_icons/game-rummy.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Spin Rummy",
+    "slug": "spin-rummy",
+    "image": "/images/new_icons/spin-rummy.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "VIP Rummy",
+    "slug": "vip-rummy",
+    "image": "/images/new_icons/vip-rummy.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Rummy Zip",
+    "slug": "rummy-zip",
+    "image": "/images/new_icons/rummy-zip.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "Gold Rummy",
+    "slug": "gold-rummy",
+    "image": "/images/new_icons/gold-rummy.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "IC7 Game",
+    "slug": "ic7-game",
+    "image": "/images/new_icons/ic7-game.png",
+    "status": "unavailable"
+  },
+  {
+    "name": "EX Game",
+    "slug": "ex-game",
+    "image": "/images/new_icons/ex-game.png",
+    "status": "unavailable"
   }
 ]
