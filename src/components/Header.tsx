@@ -139,6 +139,25 @@ export const Header: React.FC<HeaderProps> = ({ onSearchOpen }) => {
                 <ChevronRight className="w-4 h-4 text-gray-500" />
               </NavLink>
             ))}
+
+            <div className="pt-2 border-t border-gray-800/80 my-1">
+              <NavLink
+                to="/about"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-gray-400 hover:text-white"
+              >
+                <span>About Us</span>
+                <ChevronRight className="w-3.5 h-3.5 text-gray-600" />
+              </NavLink>
+              <NavLink
+                to="/contact"
+                onClick={() => setMobileMenuOpen(false)}
+                className="flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-gray-400 hover:text-white"
+              >
+                <span>Contact Us</span>
+                <ChevronRight className="w-3.5 h-3.5 text-gray-600" />
+              </NavLink>
+            </div>
           </div>
 
           <div className="pt-3 border-t border-gray-800">

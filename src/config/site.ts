@@ -34,10 +34,7 @@ export const siteConfig = {
     { label: 'Home', path: '/' },
     { label: 'All Games', path: '/all-games' },
     { label: 'Rummy Games', path: '/category/rummy-games' },
-    { label: 'Card Games', path: '/category/card-games' },
     { label: 'Latest Games', path: '/category/latest-games' },
-    { label: 'About Us', path: '/about' },
-    { label: 'Contact Us', path: '/contact' },
   ],
   footerLinks: {
     explore: [
