@@ -55,7 +55,14 @@ export const NotFound: React.FC = () => {
                 to={`/game/${game.slug}`}
                 className="p-2.5 rounded-xl bg-[#E8EAF0]/50 border border-gray-200 hover:border-[#D900E8] transition-all flex items-center gap-2"
               >
-                <img src={game.image} alt={game.name} className="w-8 h-8 rounded-lg bg-[#191D29]" />
+                <img
+                  src={game.image}
+                  alt={game.name}
+                  onError={(e) => {
+                    (e.currentTarget as HTMLImageElement).src = '/images/logo/rummy728-logo.png';
+                  }}
+                  className="w-8 h-8 rounded-lg aspect-square object-contain"
+                />
                 <span className="text-xs font-bold text-[#252A35] truncate">{game.name}</span>
               </Link>
             ))}

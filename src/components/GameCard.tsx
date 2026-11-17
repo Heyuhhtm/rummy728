@@ -30,12 +30,15 @@ export const GameCard: React.FC<GameCardProps> = ({ game }) => {
       </div>
 
       {/* Game Square Image Area */}
-      <div className="relative w-full aspect-square bg-[#12151E] overflow-hidden flex items-center justify-center p-3">
+      <div className="relative w-full aspect-square overflow-hidden flex items-center justify-center p-2.5 sm:p-3">
         <img
           src={game.image}
           alt={`${game.name} Logo`}
           loading="lazy"
-          className="w-full h-full object-contain rounded-xl transition-transform duration-300 group-hover:scale-105"
+          onError={(e) => {
+            (e.currentTarget as HTMLImageElement).src = '/images/logo/rummy728-logo.png';
+          }}
+          className="w-full h-full object-contain aspect-square rounded-2xl transition-transform duration-300 group-hover:scale-105"
         />
         
         {/* Subtle overlay on hover */}

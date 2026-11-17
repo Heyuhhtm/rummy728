@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Gamepad2, Send, ShieldAlert, Mail, Heart } from 'lucide-react';
+import { Send, ShieldAlert, Mail, Heart } from 'lucide-react';
 import { siteConfig } from '../config/site';
 
 export const Footer: React.FC = () => {
@@ -10,10 +10,12 @@ export const Footer: React.FC = () => {
       <div className="bg-[#191D29] border-b border-gray-800 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="flex items-center gap-3">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#8B35F5] to-[#D900E8] p-[2px] shadow-md">
-              <div className="w-full h-full bg-[#191D29] rounded-[10px] flex items-center justify-center border border-[#FFB800]/50">
-                <Gamepad2 className="w-7 h-7 text-[#FFB800]" />
-              </div>
+            <div className="relative w-12 h-12 rounded-xl overflow-hidden shadow-md">
+              <img
+                src="/images/logo/rummy728-logo.png"
+                alt="RUMMY728 Logo"
+                className="w-full h-full object-cover"
+              />
             </div>
             <div>
               <div className="flex items-baseline gap-1">

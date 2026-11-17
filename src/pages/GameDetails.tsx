@@ -108,11 +108,14 @@ export const GameDetails: React.FC = () => {
             <div className="lg:col-span-4 flex flex-col items-center text-center space-y-4">
               
               {/* Game Square Logo Frame */}
-              <div className="relative w-48 sm:w-56 aspect-square rounded-2xl bg-[#12151E] p-3 shadow-md border-2 border-gray-100 flex items-center justify-center">
+              <div className="relative w-48 sm:w-56 aspect-square rounded-2xl overflow-hidden p-2 shadow-sm border border-gray-200 flex items-center justify-center bg-white">
                 <img
                   src={game.image}
                   alt={`${game.name} Logo`}
-                  className="w-full h-full object-contain rounded-xl"
+                  onError={(e) => {
+                    (e.currentTarget as HTMLImageElement).src = '/images/logo/rummy728-logo.png';
+                  }}
+                  className="w-full h-full object-contain aspect-square rounded-2xl"
                 />
                 {game.isNew && (
                   <span className="absolute top-2 right-2 px-2.5 py-0.5 rounded-full text-[10px] font-extrabold uppercase tracking-wider bg-gradient-to-r from-[#D900E8] to-[#8B35F5] text-white">

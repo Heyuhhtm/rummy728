@@ -1,9 +1,10 @@
 export const siteConfig = {
   name: 'RUMMY728',
+  logo: '/images/logo/rummy728-logo.png',
   tagline: 'Premium Gaming Applications Discovery & Download Website',
   description: 'Explore the latest rummy, card, and casino gaming applications. Verified game updates, direct APK releases, and community links.',
   url: 'https://rummy728.com',
-  ogImage: '/images/og-banner.png',
+  ogImage: '/images/logo/rummy728-logo.png',
   contactEmail: 'support@rummy728.com',
   telegramUrl: 'https://t.me/+Nh_3uH9THdpjMjZl', // Official Telegram community
   social: {

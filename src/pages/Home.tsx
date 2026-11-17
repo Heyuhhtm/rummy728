@@ -200,7 +200,10 @@ export const Home: React.FC = () => {
               <img
                 src={game.image}
                 alt={game.name}
-                className="w-12 h-12 rounded-lg bg-[#191D29] object-contain group-hover:scale-105 transition-transform"
+                onError={(e) => {
+                  (e.currentTarget as HTMLImageElement).src = '/images/logo/rummy728-logo.png';
+                }}
+                className="w-12 h-12 rounded-lg aspect-square object-contain group-hover:scale-105 transition-transform"
               />
               <div className="min-w-0 flex-1">
                 <span className="text-[10px] font-bold text-[#8B35F5] uppercase block truncate">

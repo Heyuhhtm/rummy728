@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
-import { Menu, X, Search, Gamepad2, Send, ChevronRight } from 'lucide-react';
+import { Menu, X, Search, Send, ChevronRight } from 'lucide-react';
 import { siteConfig } from '../config/site';
 
 interface HeaderProps {
@@ -28,10 +28,12 @@ export const Header: React.FC<HeaderProps> = ({ onSearchOpen }) => {
           
           {/* Brand Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#8B35F5] to-[#D900E8] p-[2px] shadow-md group-hover:scale-105 transition-transform duration-200">
-              <div className="w-full h-full bg-[#191D29] rounded-[10px] flex items-center justify-center border border-[#FFB800]/50">
-                <Gamepad2 className="w-7 h-7 text-[#FFB800] group-hover:rotate-12 transition-transform duration-300" />
-              </div>
+            <div className="relative w-12 h-12 rounded-xl overflow-hidden shadow-lg shadow-[#D900E8]/30 group-hover:scale-105 transition-transform duration-200">
+              <img
+                src="/images/logo/rummy728-logo.png"
+                alt="RUMMY728 Logo"
+                className="w-full h-full object-cover"
+              />
             </div>
             <div className="flex flex-col">
               <div className="flex items-baseline gap-1">
